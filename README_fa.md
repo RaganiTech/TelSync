@@ -181,49 +181,6 @@ flutter run
 flutter build apk --release --split-per-abi
 ```
 
----
-
-## ☕ حمایت مالی و دونیت (Donation)
-
-تلسینک به عنوان یک پروژه مستقل و آزاد توسعه یافته است. در صورتی که این برنامه برای شما کاربردی بوده و از آن راضی هستید، می‌توانید با روش‌های زیر از توسعه‌دهنده حمایت کنید:
-
-### 🌟 ۱. ستاره دادن به مخزن (Star)
-ساده‌ترین و بزرگ‌ترین حمایت، زدن دکمه **ستاره (⭐ Star)** در بالای همین صفحه گیت‌هاب است که باعث دیده‌شدن پروژه در جامعه کاربری می‌شود.
-
-</div>
-
-<div align="center">
-
-[![Star History Chart](https://api.star-history.com/svg?repos=RaganiTech/TelSync&type=Date)](https://star-history.com/#RaganiTech/TelSync&Date)
-
-</div>
-
-<div dir="rtl">
-
-### ☕ ۲. حمایت ریالی آنلاین با ریمیت (خرید قهوه)
-می‌توانید به سادگی و از طریق کارت‌های بانکی عضو شتاب در درگاه **ریمیت** حامی توسعه‌دهنده تلسینک باشید:
-
-</div>
-
-<p align="center">
-  <a href="https://reymit.ir/raganitech" target="_blank">
-    <img src="https://img.shields.io/badge/حمایت_در_ریمیت-reymit.ir%2Fraganitech-FF5722?style=for-the-badge&logo=coffeescript&logoColor=white" alt="حمایت در ریمیت" height="45" style="border-radius: 8px;" />
-  </a>
-</p>
-
-<div dir="rtl">
-
-### 🪙 ۳. کیف‌پول‌های ارز دیجیتال (تتر دلاری)
-امکان دونیت دلاری از طریق کیف‌پول **Trust Wallet** با استیبل‌کوین تتر (USDT) فراهم است:
-
-| شبکه و رمزارز | آدرس کیف‌پول |
-| :--- | :--- |
-| **تتر بر بستر ترون (USDT - TRC20)** *(رایج‌ترین شبکه · پشتیبانی در تمام صرافی‌ها)* | `TVxmYBhxAwUrrg8WxqJH1CaMxuVG5c1Hgp` |
-| **تتر بر بستر بایننس اسمارت چین (USDT - BEP20)** *(کمترین کارمزد انتقال)* | `0x9529b9c712E306Eaed6c852e93239499CEA973db` |
-| **تتر بر بستر اتریوم و پالیگان (USDT - ERC20 / Polygon)** | `0x9529b9c712E306Eaed6c852e93239499CEA973db` |
-
----
-
 ## ✏️ تقدیر و تشکر از پروژه‌های مادر
 
 از سازندگان و نگه‌دارندگان پروژه‌های متن‌باز زیر صمیمانه سپاسگزاریم:
