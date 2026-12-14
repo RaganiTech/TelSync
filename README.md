@@ -171,40 +171,6 @@ flutter run
 flutter build apk --release --split-per-abi
 ```
 
----
-
-## ☕ Support & Donations
-
-TelSync is developed and maintained as an independent open-source project. If TelSync saved your time or helped you sync your contacts effortlessly, you can support its ongoing development:
-
-### 🌟 1. Star the Repository
-Giving a **Star (⭐)** at the top right of this GitHub page helps other users find this project!
-
-<div align="center">
-
-[![Star History Chart](https://api.star-history.com/svg?repos=RaganiTech/TelSync&type=Date)](https://star-history.com/#RaganiTech/TelSync&Date)
-
-</div>
-
-### ☕ 2. Rial Donation (Reymit / Coffee)
-You can support the developer directly using Iranian debit cards via **Reymit**:
-<p align="center">
-  <a href="https://reymit.ir/raganitech" target="_blank">
-    <img src="https://img.shields.io/badge/Donate-Reymit.ir%2Fraganitech-FF5722?style=for-the-badge&logo=coffeescript&logoColor=white" alt="Donate via Reymit" height="45" style="border-radius: 8px;" />
-  </a>
-</p>
-
-### 🪙 3. Crypto Wallets (Tether USDT)
-You can support development internationally using **Tether (USDT)** via Trust Wallet:
-
-| Cryptocurrency / Network | Address |
-| :--- | :--- |
-| **USDT (Tron / TRC-20)** *(Most Common · All Exchanges)* | `TVxmYBhxAwUrrg8WxqJH1CaMxuVG5c1Hgp` |
-| **USDT (BNB Smart Chain / BEP-20)** *(Lowest Fees)* | `0x9529b9c712E306Eaed6c852e93239499CEA973db` |
-| **USDT (Ethereum / ERC-20 & Polygon)** | `0x9529b9c712E306Eaed6c852e93239499CEA973db` |
-
----
-
 ## ✏️ Acknowledgements & Credits
 
 We extend our deepest gratitude to the open-source projects and authors whose work makes TelSync possible:
